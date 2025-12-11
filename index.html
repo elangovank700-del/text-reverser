@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Free Online Text Reverser</title>
+  <meta name="description" content="Instantly reverse any text — free, fast, and private. Works 100% in your browser.">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 650px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #ffffff;
+      color: #212529;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+      color: #2c3e50;
+    }
+    textarea {
+      width: 100%;
+      min-height: 110px;
+      padding: 14px;
+      font-size: 16px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      margin: 12px 0;
+      resize: vertical;
+    }
+    button {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      background: #4361ee;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #3a56d4;
+    }
+    .ads-placeholder {
+      text-align: center;
+      margin: 30px 0;
+      color: #6c757d;
+      font-style: italic;
+    }
+  </style>
+  <!-- AdSense Auto Ads ca-pub-4901045628590597 -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-YOUR_ID"
+      crossorigin="anonymous"></script>
+</head>
+<body>
+  <h1>Free Online Text Reverser</h1>
+  <textarea id="input" placeholder="Type or paste your text here..."></textarea>
+  <button onclick="reverseText()">Reverse Text</button>
+  <textarea id="output" placeholder="Reversed text will appear here..." readonly></textarea>
+
+  <div class="ads-placeholder">
+    <!-- Ads will appear here automatically -->
+  </div>
+
+  <script>
+    function reverseText() {
+      const input = document.getElementById('input').value;
+      const reversed = input.split('').reverse().join('');
+      document.getElementById('output').value = reversed;
+    }
+  </script>
+</body>
+</html>
+
